@@ -67,6 +67,7 @@ flyway-next-v: none
 - [x] casehubio/casehub-pages#746 — issue 746
 - [x] casehubio/casehub-pages#749 — Migrate playbook-split-view to pages-three-way-viewer
 - [x] casehubio/casehub-pages#750 — Adopt ViewerController in playbook controller
+- [ ] casehubio/casehub-pages#790 — feat: migrate auth UI from mosaic to pages
 
 ## Deferred
 - [ ] Conditional WebSocket endpoint mechanism (S / Med) []
